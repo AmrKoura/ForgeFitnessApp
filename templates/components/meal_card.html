@@ -1,0 +1,14 @@
+<article class="mini-card meal-item" data-food-id="{{ item.id }}" data-target-macro="protein" data-target-macro-value="{{ item.protein }}">
+  <div>
+    <p class="font-semibold text-sm">{{ item.name }}</p>
+    <p class="text-xs text-slate-400">{{ item.grams }} g</p>
+  </div>
+  <div class="flex items-center gap-2">
+    <span class="macro-pill">P {{ item.protein }}</span>
+    <span class="macro-pill">C {{ item.carbs }}</span>
+    <span class="macro-pill">F {{ item.fat }}</span>
+    <button type="button" class="swap-food-btn btn-inline" data-food-id="{{ item.id }}" data-target-macro="protein" data-target-macro-value="{{ item.protein }}">
+      Swap
+    </button>
+  </div>
+</article>

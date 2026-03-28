@@ -1,0 +1,18 @@
+<article class="mini-card exercise-item" data-exercise-id="{{ exercise.id }}">
+  <div>
+    <p class="font-semibold text-sm">{{ exercise.name }}</p>
+    <p class="text-xs text-slate-400">{{ exercise.primary_muscle }} | {{ exercise.equipment }}</p>
+  </div>
+  <div class="flex items-center gap-2">
+    <span class="macro-pill">{{ exercise.sets }} x {{ exercise.reps }}</span>
+    <button
+      type="button"
+      class="swap-exercise-btn btn-inline"
+      data-exercise-id="{{ exercise.id }}"
+      data-sets="{{ exercise.sets }}"
+      data-reps="{{ exercise.reps }}"
+    >
+      Swap
+    </button>
+  </div>
+</article>

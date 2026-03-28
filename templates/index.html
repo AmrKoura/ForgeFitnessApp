@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitForge | Starter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body class="bg-slate-950 text-slate-100 min-h-screen">
+    <main class="max-w-5xl mx-auto px-4 py-8 md:py-12">
+      <header class="mb-8">
+        <p class="text-xs uppercase tracking-[0.3em] text-emerald-300">FitForge</p>
+        <h1 class="text-3xl md:text-5xl font-black mt-2">Personal Fitness Planner</h1>
+        <p class="text-slate-300 mt-3 max-w-2xl">
+          Enter your stats, choose your goal, and generate a starter meal plus workout plan with swap-ready cards.
+        </p>
+      </header>
+
+      <section class="grid gap-6 md:grid-cols-[1.1fr_0.9fr]">
+        <article class="card-shell p-5 md:p-6">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="text-lg font-semibold">Build Your Plan</h2>
+            <span id="stepLabel" class="text-xs font-medium text-emerald-300">Step 1 of 3</span>
+          </div>
+
+          <form id="userProfileForm" class="space-y-5">
+            <section class="step-panel" data-step="0">
+              <h3 class="font-semibold mb-3">Body Data</h3>
+              <div class="grid grid-cols-2 gap-3">
+                <label class="field-label">Weight (kg)
+                  <input class="field-input" type="number" step="0.1" min="30" max="300" name="weight_kg" required />
+                </label>
+                <label class="field-label">Body Fat (%)
+                  <input class="field-input" type="number" step="0.1" min="2" max="70" name="body_fat_percent" required />
+                </label>
+                <label class="field-label">Skeletal Muscle (kg)
+                  <input class="field-input" type="number" step="0.1" min="10" max="100" name="skeletal_muscle_mass_kg" required />
+                </label>
+                <label class="field-label">Height (cm)
+                  <input class="field-input" type="number" step="0.1" min="120" max="230" name="height_cm" required />
+                </label>
+                <label class="field-label">Age
+                  <input class="field-input" type="number" min="14" max="90" name="age" required />
+                </label>
+                <label class="field-label">Gender
+                  <select class="field-input" name="gender" required>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                  </select>
+                </label>
+              </div>
+            </section>
+
+            <section class="step-panel hidden" data-step="1">
+              <h3 class="font-semibold mb-3">Goal Setup</h3>
+              <div class="grid grid-cols-1 gap-3">
+                <label class="field-label">Goal
+                  <select class="field-input" name="goal" required>
+                    <option value="cut">Cut</option>
+                    <option value="maintain">Maintain</option>
+                    <option value="bulk">Bulk</option>
+                  </select>
+                </label>
+                <label class="field-label">Activity Level
+                  <select class="field-input" name="activity_level" required>
+                    <option value="sedentary">Sedentary</option>
+                    <option value="lightly active">Lightly active</option>
+                    <option value="moderately active" selected>Moderately active</option>
+                    <option value="very active">Very active</option>
+                    <option value="athlete">Athlete</option>
+                  </select>
+                </label>
+                <label class="field-label">Workout Days Per Week
+                  <select class="field-input" name="workout_days_per_week" required>
+                    <option value="3">3</option>
+                    <option value="4" selected>4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                  </select>
+                </label>
+                <label class="field-row">
+                  <input type="checkbox" name="is_refeed" />
+                  <span>Mark today as refeed day (Cut phase only)</span>
+                </label>
+              </div>
+            </section>
+
+            <section class="step-panel hidden" data-step="2">
+              <h3 class="font-semibold mb-3">Preferences</h3>
+              <div class="grid grid-cols-1 gap-3">
+                <label class="field-label">Dietary Restrictions (comma separated)
+                  <input class="field-input" type="text" name="dietary_restrictions" placeholder="vegetarian, no dairy, no pork" />
+                </label>
+                <label class="field-label">Preferred Equipment (optional)
+                  <input class="field-input" type="text" name="preferred_equipment" placeholder="dumbbell, cable, machine" />
+                </label>
+              </div>
+              <p class="text-xs text-slate-400 mt-3">
+                Starter behavior uses local placeholder data. You can expand the dataset without changing endpoint contracts.
+              </p>
+            </section>
+
+            <div class="flex gap-3 pt-2">
+              <button id="prevStepBtn" type="button" class="btn-secondary hidden">Back</button>
+              <button id="nextStepBtn" type="button" class="btn-secondary">Next</button>
+              <button id="generateBtn" type="submit" class="btn-primary hidden">Generate Plan</button>
+            </div>
+          </form>
+        </article>
+
+        <article class="card-shell p-5 md:p-6">
+          <h2 class="text-lg font-semibold">Live Output</h2>
+          <p class="text-sm text-slate-400 mt-1">Your metrics and generated plan preview appear here.</p>
+
+          <div id="statusBox" class="status-box mt-4 hidden"></div>
+
+          <section class="mt-4">
+            <h3 class="text-sm uppercase tracking-wide text-slate-400">Metrics</h3>
+            <div id="metricsPanel" class="mt-2 space-y-2 text-sm text-slate-200"></div>
+          </section>
+
+          <section class="mt-5">
+            <h3 class="text-sm uppercase tracking-wide text-slate-400">Meal Plan</h3>
+            <div id="mealPlanPanel" class="mt-2 space-y-3"></div>
+          </section>
+
+          <section class="mt-5">
+            <h3 class="text-sm uppercase tracking-wide text-slate-400">Workout Plan</h3>
+            <div id="workoutPlanPanel" class="mt-2 space-y-3"></div>
+          </section>
+        </article>
+      </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+  </body>
+</html>
