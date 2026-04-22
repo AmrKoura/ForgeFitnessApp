@@ -25,12 +25,38 @@ def _is_food_allowed(food: Dict[str, Any], restrictions: Optional[Iterable[str]]
 
     if "vegetarian" in restriction_set and "vegetarian" not in tags:
         return False
+    if "vegan" in restriction_set and "vegan" not in tags:
+        return False
     if "no dairy" in restriction_set and "dairy" in tags:
         return False
     if "no pork" in restriction_set and "pork" in tags:
         return False
+    if "halal" in restriction_set:
+        forbidden = {"pork"}
+        if tags & forbidden:
+            return False
+    if "no nuts" in restriction_set and "nuts" in tags:
+        return False
+    if "no soy" in restriction_set and "soy" in tags:
+        return False
 
     return True
+
+
+def get_food_candidates(
+    foods: List[Dict[str, Any]],
+    category: str,
+    dietary_restrictions: Optional[Iterable[str]] = None,
+    exclude_ids: Optional[Iterable[str]] = None,
+) -> List[Dict[str, Any]]:
+    excluded = set(exclude_ids or [])
+    return [
+        food
+        for food in foods
+        if food["id"] not in excluded
+        and food.get("category") == category
+        and _is_food_allowed(food, dietary_restrictions)
+    ]
 
 
 def _food_totals_for_grams(food: Dict[str, Any], grams: float) -> Dict[str, float]:
@@ -66,31 +92,29 @@ def _find_food_by_id(food_id: str, foods: List[Dict[str, Any]]) -> Dict[str, Any
     raise ValueError(f"Food '{food_id}' was not found.")
 
 
-def _pick_food(
-    foods: List[Dict[str, Any]],
-    category: str,
-    restrictions: Optional[Iterable[str]] = None,
-    exclude_ids: Optional[set[str]] = None,
-) -> Dict[str, Any]:
-    exclude_ids = exclude_ids or set()
-
-    for food in foods:
-        if food["id"] in exclude_ids:
-            continue
-        if food["category"] != category:
-            continue
-        if _is_food_allowed(food, restrictions):
-            return food
-
-    raise ValueError(f"No foods available for category '{category}' after filtering.")
-
-
 def _grams_for_macro_target(food: Dict[str, Any], macro: str, macro_target_g: float) -> float:
     macro_per_100g = float(food["per_100g"].get(macro, 0))
     if macro_target_g <= 0 or macro_per_100g <= 0:
         return float(food.get("common_serving_g", 100))
 
     return (macro_target_g / macro_per_100g) * 100
+
+
+def _pick_with_rotation(
+    foods: List[Dict[str, Any]],
+    category: str,
+    restrictions: Optional[Iterable[str]],
+    used_ids: set[str],
+) -> Optional[Dict[str, Any]]:
+    """Pick a food, preferring ones not yet used. Falls back to reusing if pool is exhausted."""
+    candidates = get_food_candidates(foods, category, restrictions)
+    if not candidates:
+        return None
+
+    fresh = [food for food in candidates if food["id"] not in used_ids]
+    if fresh:
+        return fresh[0]
+    return candidates[0]
 
 
 def generate_meal_plan(
@@ -111,16 +135,24 @@ def generate_meal_plan(
     total_carbs = float(macro_targets["carbs_g"])
     total_fat = float(macro_targets["fat_g"])
 
-    for meal_name, split in MEAL_DISTRIBUTION.items():
-        protein_food = _pick_food(foods, "protein", dietary_restrictions)
-        carb_food = _pick_food(foods, "carb", dietary_restrictions)
-        fat_food = _pick_food(foods, "fat", dietary_restrictions)
+    used = {"protein": set(), "carb": set(), "fat": set(), "veggie": set()}
 
-        # Veggies are optional for macro matching, but they make the meal output realistic.
-        try:
-            veggie_food = _pick_food(foods, "veggie", dietary_restrictions)
-        except ValueError:
-            veggie_food = None
+    for meal_name, split in MEAL_DISTRIBUTION.items():
+        protein_food = _pick_with_rotation(foods, "protein", dietary_restrictions, used["protein"])
+        carb_food = _pick_with_rotation(foods, "carb", dietary_restrictions, used["carb"])
+        fat_food = _pick_with_rotation(foods, "fat", dietary_restrictions, used["fat"])
+        veggie_food = _pick_with_rotation(foods, "veggie", dietary_restrictions, used["veggie"])
+
+        if not protein_food or not carb_food or not fat_food:
+            raise ValueError(
+                "Could not find suitable foods for all macro categories with current restrictions."
+            )
+
+        used["protein"].add(protein_food["id"])
+        used["carb"].add(carb_food["id"])
+        used["fat"].add(fat_food["id"])
+        if veggie_food:
+            used["veggie"].add(veggie_food["id"])
 
         protein_target = total_protein * split["protein"]
         carbs_target = total_carbs * split["carbs"]
@@ -159,28 +191,46 @@ def generate_meal_plan(
     }
 
 
+def get_swap_food_options(
+    current_food_id: str,
+    foods: List[Dict[str, Any]],
+    dietary_restrictions: Optional[Iterable[str]] = None,
+    limit: int = 8,
+) -> List[Dict[str, Any]]:
+    current = _find_food_by_id(current_food_id, foods)
+    candidates = get_food_candidates(
+        foods,
+        category=current["category"],
+        dietary_restrictions=dietary_restrictions,
+        exclude_ids=[current_food_id],
+    )
+    return candidates[:limit]
+
+
 def swap_food(
     current_food_id: str,
     foods: List[Dict[str, Any]],
     target_macro: str = "protein",
     target_macro_value: Optional[float] = None,
     dietary_restrictions: Optional[Iterable[str]] = None,
+    replacement_id: Optional[str] = None,
 ) -> Dict[str, Any]:
     current_food = _find_food_by_id(current_food_id, foods)
-    category = current_food["category"]
 
-    candidates = [
-        food
-        for food in foods
-        if food["id"] != current_food_id
-        and food["category"] == category
-        and _is_food_allowed(food, dietary_restrictions)
-    ]
-
-    if not candidates:
-        raise ValueError(f"No swap candidates found for food '{current_food_id}'.")
-
-    replacement = candidates[0]
+    if replacement_id:
+        replacement = _find_food_by_id(replacement_id, foods)
+        if replacement["category"] != current_food["category"]:
+            raise ValueError("Replacement food must be in the same category as the current food.")
+    else:
+        candidates = get_food_candidates(
+            foods,
+            category=current_food["category"],
+            dietary_restrictions=dietary_restrictions,
+            exclude_ids=[current_food_id],
+        )
+        if not candidates:
+            raise ValueError(f"No swap candidates found for food '{current_food_id}'.")
+        replacement = candidates[0]
 
     if target_macro_value is None:
         default_grams = float(current_food.get("common_serving_g", 100))

@@ -20,6 +20,16 @@
     "difficulty": "beginner"
   },
   {
+    "id": "incline_dumbbell_press",
+    "name": "Incline Dumbbell Press",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["shoulders", "triceps"],
+    "equipment": "dumbbell",
+    "movement_type": "compound",
+    "category": "push",
+    "difficulty": "intermediate"
+  },
+  {
     "id": "incline_machine_press",
     "name": "Incline Machine Press",
     "primary_muscle": "chest",
@@ -28,6 +38,67 @@
     "movement_type": "compound",
     "category": "push",
     "difficulty": "beginner"
+  },
+  {
+    "id": "machine_chest_press",
+    "name": "Machine Chest Press",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["triceps", "shoulders"],
+    "equipment": "machine",
+    "movement_type": "compound",
+    "category": "push",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "cable_chest_fly",
+    "name": "Cable Chest Fly",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["shoulders"],
+    "equipment": "cable",
+    "movement_type": "isolation",
+    "category": "push",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "push_up",
+    "name": "Push-Up",
+    "primary_muscle": "chest",
+    "secondary_muscles": ["triceps", "shoulders", "abs"],
+    "equipment": "bodyweight",
+    "movement_type": "bodyweight",
+    "category": "push",
+    "difficulty": "beginner"
+  },
+
+  {
+    "id": "conventional_deadlift",
+    "name": "Conventional Deadlift",
+    "primary_muscle": "back",
+    "secondary_muscles": ["glutes", "hamstrings", "traps", "forearms"],
+    "equipment": "barbell",
+    "movement_type": "compound",
+    "category": "pull",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "pull_up",
+    "name": "Pull-Up",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "rear_delts"],
+    "equipment": "bodyweight",
+    "movement_type": "bodyweight",
+    "category": "pull",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "chin_up",
+    "name": "Chin-Up",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps"],
+    "equipment": "bodyweight",
+    "movement_type": "bodyweight",
+    "category": "pull",
+    "difficulty": "intermediate"
   },
   {
     "id": "lat_pulldown",
@@ -51,7 +122,7 @@
   },
   {
     "id": "chest_supported_row",
-    "name": "Chest Supported Row",
+    "name": "Chest-Supported Row",
     "primary_muscle": "back",
     "secondary_muscles": ["biceps"],
     "equipment": "machine",
@@ -60,11 +131,62 @@
     "difficulty": "intermediate"
   },
   {
+    "id": "dumbbell_row",
+    "name": "One-Arm Dumbbell Row",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "rear_delts"],
+    "equipment": "dumbbell",
+    "movement_type": "compound",
+    "category": "pull",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "t_bar_row",
+    "name": "T-Bar Row",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "rear_delts"],
+    "equipment": "barbell",
+    "movement_type": "compound",
+    "category": "pull",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "inverted_row",
+    "name": "Inverted Row",
+    "primary_muscle": "back",
+    "secondary_muscles": ["biceps", "rear_delts"],
+    "equipment": "bodyweight",
+    "movement_type": "bodyweight",
+    "category": "pull",
+    "difficulty": "beginner"
+  },
+
+  {
     "id": "barbell_overhead_press",
     "name": "Barbell Overhead Press",
     "primary_muscle": "shoulders",
     "secondary_muscles": ["triceps", "upper_chest"],
     "equipment": "barbell",
+    "movement_type": "compound",
+    "category": "push",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "seated_dumbbell_press",
+    "name": "Seated Dumbbell Shoulder Press",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["triceps"],
+    "equipment": "dumbbell",
+    "movement_type": "compound",
+    "category": "push",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "arnold_press",
+    "name": "Arnold Press",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": ["triceps"],
+    "equipment": "dumbbell",
     "movement_type": "compound",
     "category": "push",
     "difficulty": "intermediate"
@@ -79,6 +201,27 @@
     "category": "push",
     "difficulty": "beginner"
   },
+  {
+    "id": "cable_face_pull",
+    "name": "Cable Face Pull",
+    "primary_muscle": "rear_delts",
+    "secondary_muscles": ["traps", "back"],
+    "equipment": "cable",
+    "movement_type": "isolation",
+    "category": "pull",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dumbbell_rear_delt_fly",
+    "name": "Dumbbell Rear Delt Fly",
+    "primary_muscle": "rear_delts",
+    "secondary_muscles": ["back"],
+    "equipment": "dumbbell",
+    "movement_type": "isolation",
+    "category": "pull",
+    "difficulty": "beginner"
+  },
+
   {
     "id": "cable_tricep_pushdown",
     "name": "Cable Tricep Pushdown",
@@ -100,10 +243,31 @@
     "difficulty": "beginner"
   },
   {
+    "id": "close_grip_bench_press",
+    "name": "Close-Grip Bench Press",
+    "primary_muscle": "triceps",
+    "secondary_muscles": ["chest", "shoulders"],
+    "equipment": "barbell",
+    "movement_type": "compound",
+    "category": "push",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "skullcrusher",
+    "name": "Skullcrusher",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "equipment": "barbell",
+    "movement_type": "isolation",
+    "category": "push",
+    "difficulty": "intermediate"
+  },
+
+  {
     "id": "barbell_bicep_curl",
     "name": "Barbell Bicep Curl",
     "primary_muscle": "biceps",
-    "secondary_muscles": [],
+    "secondary_muscles": ["forearms"],
     "equipment": "barbell",
     "movement_type": "isolation",
     "category": "pull",
@@ -113,12 +277,43 @@
     "id": "incline_db_curl",
     "name": "Incline Dumbbell Curl",
     "primary_muscle": "biceps",
-    "secondary_muscles": [],
+    "secondary_muscles": ["forearms"],
     "equipment": "dumbbell",
     "movement_type": "isolation",
     "category": "pull",
     "difficulty": "beginner"
   },
+  {
+    "id": "hammer_curl",
+    "name": "Hammer Curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": ["forearms"],
+    "equipment": "dumbbell",
+    "movement_type": "isolation",
+    "category": "pull",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "cable_bicep_curl",
+    "name": "Cable Bicep Curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": ["forearms"],
+    "equipment": "cable",
+    "movement_type": "isolation",
+    "category": "pull",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "preacher_curl",
+    "name": "Preacher Curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": ["forearms"],
+    "equipment": "machine",
+    "movement_type": "isolation",
+    "category": "pull",
+    "difficulty": "beginner"
+  },
+
   {
     "id": "barbell_back_squat",
     "name": "Barbell Back Squat",
@@ -130,6 +325,26 @@
     "difficulty": "intermediate"
   },
   {
+    "id": "front_squat",
+    "name": "Front Squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes", "abs"],
+    "equipment": "barbell",
+    "movement_type": "compound",
+    "category": "legs",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "goblet_squat",
+    "name": "Goblet Squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": ["glutes"],
+    "equipment": "dumbbell",
+    "movement_type": "compound",
+    "category": "legs",
+    "difficulty": "beginner"
+  },
+  {
     "id": "leg_press",
     "name": "Leg Press",
     "primary_muscle": "quads",
@@ -139,6 +354,17 @@
     "category": "legs",
     "difficulty": "beginner"
   },
+  {
+    "id": "leg_extension",
+    "name": "Leg Extension",
+    "primary_muscle": "quads",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "movement_type": "isolation",
+    "category": "legs",
+    "difficulty": "beginner"
+  },
+
   {
     "id": "romanian_deadlift",
     "name": "Romanian Deadlift",
@@ -160,6 +386,27 @@
     "difficulty": "beginner"
   },
   {
+    "id": "seated_leg_curl",
+    "name": "Seated Leg Curl",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "movement_type": "isolation",
+    "category": "legs",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "good_morning",
+    "name": "Good Morning",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": ["glutes", "back"],
+    "equipment": "barbell",
+    "movement_type": "compound",
+    "category": "legs",
+    "difficulty": "intermediate"
+  },
+
+  {
     "id": "barbell_hip_thrust",
     "name": "Barbell Hip Thrust",
     "primary_muscle": "glutes",
@@ -179,6 +426,37 @@
     "category": "legs",
     "difficulty": "beginner"
   },
+  {
+    "id": "bulgarian_split_squat",
+    "name": "Bulgarian Split Squat",
+    "primary_muscle": "glutes",
+    "secondary_muscles": ["quads", "hamstrings"],
+    "equipment": "dumbbell",
+    "movement_type": "compound",
+    "category": "legs",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "cable_glute_kickback",
+    "name": "Cable Glute Kickback",
+    "primary_muscle": "glutes",
+    "secondary_muscles": ["hamstrings"],
+    "equipment": "cable",
+    "movement_type": "isolation",
+    "category": "legs",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "step_up",
+    "name": "Dumbbell Step-Up",
+    "primary_muscle": "glutes",
+    "secondary_muscles": ["quads"],
+    "equipment": "dumbbell",
+    "movement_type": "compound",
+    "category": "legs",
+    "difficulty": "beginner"
+  },
+
   {
     "id": "standing_calf_raise",
     "name": "Standing Calf Raise",
@@ -200,6 +478,17 @@
     "difficulty": "beginner"
   },
   {
+    "id": "donkey_calf_raise",
+    "name": "Donkey Calf Raise",
+    "primary_muscle": "calves",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "movement_type": "isolation",
+    "category": "legs",
+    "difficulty": "beginner"
+  },
+
+  {
     "id": "cable_crunch",
     "name": "Cable Crunch",
     "primary_muscle": "abs",
@@ -217,6 +506,108 @@
     "equipment": "bodyweight",
     "movement_type": "bodyweight",
     "category": "core",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "side_plank",
+    "name": "Side Plank",
+    "primary_muscle": "obliques",
+    "secondary_muscles": ["abs"],
+    "equipment": "bodyweight",
+    "movement_type": "bodyweight",
+    "category": "core",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "hanging_leg_raise",
+    "name": "Hanging Leg Raise",
+    "primary_muscle": "abs",
+    "secondary_muscles": ["forearms"],
+    "equipment": "bodyweight",
+    "movement_type": "bodyweight",
+    "category": "core",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "ab_wheel_rollout",
+    "name": "Ab Wheel Rollout",
+    "primary_muscle": "abs",
+    "secondary_muscles": ["obliques"],
+    "equipment": "bodyweight",
+    "movement_type": "bodyweight",
+    "category": "core",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "russian_twist",
+    "name": "Russian Twist",
+    "primary_muscle": "obliques",
+    "secondary_muscles": ["abs"],
+    "equipment": "bodyweight",
+    "movement_type": "bodyweight",
+    "category": "core",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "pallof_press",
+    "name": "Pallof Press",
+    "primary_muscle": "abs",
+    "secondary_muscles": ["obliques"],
+    "equipment": "cable",
+    "movement_type": "isolation",
+    "category": "core",
+    "difficulty": "beginner"
+  },
+
+  {
+    "id": "barbell_shrug",
+    "name": "Barbell Shrug",
+    "primary_muscle": "traps",
+    "secondary_muscles": ["forearms"],
+    "equipment": "barbell",
+    "movement_type": "isolation",
+    "category": "pull",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "dumbbell_shrug",
+    "name": "Dumbbell Shrug",
+    "primary_muscle": "traps",
+    "secondary_muscles": ["forearms"],
+    "equipment": "dumbbell",
+    "movement_type": "isolation",
+    "category": "pull",
+    "difficulty": "beginner"
+  },
+
+  {
+    "id": "wrist_curl",
+    "name": "Barbell Wrist Curl",
+    "primary_muscle": "forearms",
+    "secondary_muscles": [],
+    "equipment": "barbell",
+    "movement_type": "isolation",
+    "category": "pull",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "reverse_wrist_curl",
+    "name": "Reverse Wrist Curl",
+    "primary_muscle": "forearms",
+    "secondary_muscles": [],
+    "equipment": "dumbbell",
+    "movement_type": "isolation",
+    "category": "pull",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "farmer_carry",
+    "name": "Farmer's Carry",
+    "primary_muscle": "forearms",
+    "secondary_muscles": ["traps", "abs"],
+    "equipment": "dumbbell",
+    "movement_type": "compound",
+    "category": "pull",
     "difficulty": "beginner"
   }
 ]

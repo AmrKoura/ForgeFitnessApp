@@ -1,0 +1,162 @@
+[
+  {
+    "id": "hip_flexor_stretch",
+    "name": "Half-Kneeling Hip Flexor Stretch",
+    "target_area": "hips",
+    "type": "static",
+    "duration_seconds": 45,
+    "description": "Kneel with one foot forward, tuck the pelvis, and gently push hips forward until you feel a stretch in the front of the rear hip. Hold each side."
+  },
+  {
+    "id": "pigeon_pose",
+    "name": "Pigeon Pose",
+    "target_area": "glutes",
+    "type": "static",
+    "duration_seconds": 60,
+    "description": "From a tabletop position, bring one shin forward at an angle and extend the other leg back. Lower the chest toward the floor for a deep glute and hip stretch."
+  },
+  {
+    "id": "thoracic_rotation",
+    "name": "Thoracic Spine Rotation",
+    "target_area": "upper back",
+    "type": "dynamic",
+    "duration_seconds": 60,
+    "description": "On all fours, place one hand behind the head and rotate the elbow up toward the ceiling, then back down under the supporting arm. 8-10 reps each side."
+  },
+  {
+    "id": "couch_stretch",
+    "name": "Couch Stretch",
+    "target_area": "quads",
+    "type": "static",
+    "duration_seconds": 60,
+    "description": "Place the top of your back foot on a couch or wall behind you, kneeling with the front foot flat. Squeeze glutes and lean upright to stretch the quad and hip flexor."
+  },
+  {
+    "id": "seated_forward_fold",
+    "name": "Seated Forward Fold",
+    "target_area": "hamstrings",
+    "type": "static",
+    "duration_seconds": 60,
+    "description": "Sit with legs extended straight ahead. Hinge at the hips and reach toward your toes, keeping the back as flat as possible."
+  },
+  {
+    "id": "world_greatest_stretch",
+    "name": "World's Greatest Stretch",
+    "target_area": "full body",
+    "type": "dynamic",
+    "duration_seconds": 90,
+    "description": "From a lunge, place hand inside front foot, rotate the opposite arm up to the ceiling, then sweep it under and through. 5 reps each side. Great pre-workout warm-up."
+  },
+  {
+    "id": "cat_cow",
+    "name": "Cat-Cow",
+    "target_area": "spine",
+    "type": "dynamic",
+    "duration_seconds": 60,
+    "description": "On all fours, alternate between arching the back toward the ceiling (cat) and dropping the belly while lifting the chest (cow). 10 slow reps."
+  },
+  {
+    "id": "child_pose",
+    "name": "Child's Pose",
+    "target_area": "lower back",
+    "type": "static",
+    "duration_seconds": 60,
+    "description": "Kneel with knees wide, sit back on the heels, and reach the arms forward, lowering the chest toward the floor."
+  },
+  {
+    "id": "downward_dog",
+    "name": "Downward Dog",
+    "target_area": "hamstrings",
+    "type": "static",
+    "duration_seconds": 45,
+    "description": "From all fours, lift the hips up and back forming an inverted V. Press heels gently toward the floor."
+  },
+  {
+    "id": "shoulder_dislocates",
+    "name": "Banded Shoulder Dislocates",
+    "target_area": "shoulders",
+    "type": "dynamic",
+    "duration_seconds": 60,
+    "description": "Hold a band wide, arms straight, and pass it from in front of you up over your head and behind. 10-15 slow reps."
+  },
+  {
+    "id": "wall_slides",
+    "name": "Wall Slides",
+    "target_area": "shoulders",
+    "type": "dynamic",
+    "duration_seconds": 60,
+    "description": "Stand against a wall with arms in a goalpost position. Slowly slide the arms up the wall and back down, keeping contact throughout."
+  },
+  {
+    "id": "deep_squat_hold",
+    "name": "Deep Squat Hold",
+    "target_area": "hips",
+    "type": "static",
+    "duration_seconds": 60,
+    "description": "Drop into a deep bodyweight squat, knees tracking out, chest tall. Use the elbows to gently push the knees out."
+  },
+  {
+    "id": "calf_stretch_wall",
+    "name": "Wall Calf Stretch",
+    "target_area": "calves",
+    "type": "static",
+    "duration_seconds": 45,
+    "description": "Place hands on a wall, step one foot back keeping the heel flat, and lean forward until you feel the calf stretch. Switch sides."
+  },
+  {
+    "id": "neck_circles",
+    "name": "Neck Circles",
+    "target_area": "neck",
+    "type": "dynamic",
+    "duration_seconds": 30,
+    "description": "Slowly circle the head 5 times in each direction. Stay gentle — no forced range."
+  },
+  {
+    "id": "foam_roll_quads",
+    "name": "Foam Roll Quads",
+    "target_area": "quads",
+    "type": "foam_roll",
+    "duration_seconds": 90,
+    "description": "Lie face down with the foam roller under one quad. Roll slowly from hip to just above the knee, pausing on tight spots."
+  },
+  {
+    "id": "foam_roll_back",
+    "name": "Foam Roll Upper Back",
+    "target_area": "upper back",
+    "type": "foam_roll",
+    "duration_seconds": 90,
+    "description": "Lie on your back with the roller under your upper back. Cross arms over the chest and roll from mid-back to shoulders, pausing to extend over tight spots."
+  },
+  {
+    "id": "foam_roll_glutes",
+    "name": "Foam Roll Glutes",
+    "target_area": "glutes",
+    "type": "foam_roll",
+    "duration_seconds": 90,
+    "description": "Sit on the roller, cross one ankle over the opposite knee, and lean toward the crossed side. Roll the glute slowly."
+  },
+  {
+    "id": "foam_roll_it_band",
+    "name": "Foam Roll IT Band",
+    "target_area": "hips",
+    "type": "foam_roll",
+    "duration_seconds": 90,
+    "description": "Lie on your side with the roller under the outer thigh. Roll from hip to just above the knee. Stack the top leg in front for support."
+  },
+  {
+    "id": "leg_swings",
+    "name": "Leg Swings",
+    "target_area": "hips",
+    "type": "dynamic",
+    "duration_seconds": 60,
+    "description": "Hold onto a wall or pole. Swing one leg forward and back, then side to side. 10 swings each direction per leg."
+  },
+  {
+    "id": "ankle_circles",
+    "name": "Ankle Circles",
+    "target_area": "ankles",
+    "type": "dynamic",
+    "duration_seconds": 45,
+    "description": "Lift one foot and rotate the ankle 10 times each direction. Repeat on the other side. Great pre-leg-day prep."
+  }
+]

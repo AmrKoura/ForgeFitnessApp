@@ -1,0 +1,152 @@
+[
+  {
+    "id": "incline_walk",
+    "name": "Incline Treadmill Walk",
+    "type": "LISS",
+    "duration_minutes": 30,
+    "intensity": "low",
+    "calorie_burn_per_min": 6,
+    "equipment": "treadmill",
+    "description": "Walk at 3.0-3.5 mph with 8-12% incline. Heart rate stays in zone 2 (60-70% max). Excellent for fat-loss without impacting recovery."
+  },
+  {
+    "id": "outdoor_walk",
+    "name": "Brisk Outdoor Walk",
+    "type": "LISS",
+    "duration_minutes": 45,
+    "intensity": "low",
+    "calorie_burn_per_min": 5,
+    "equipment": "none",
+    "description": "Brisk walking pace outdoors. Easy to recover from, perfect on rest days or after lifting."
+  },
+  {
+    "id": "steady_state_run",
+    "name": "Steady-State Run",
+    "type": "MISS",
+    "duration_minutes": 30,
+    "intensity": "moderate",
+    "calorie_burn_per_min": 11,
+    "equipment": "treadmill",
+    "description": "Continuous run at conversational pace. Builds aerobic base. Limit if cutting hard — high recovery cost."
+  },
+  {
+    "id": "stationary_bike_steady",
+    "name": "Stationary Bike (Steady)",
+    "type": "MISS",
+    "duration_minutes": 30,
+    "intensity": "moderate",
+    "calorie_burn_per_min": 9,
+    "equipment": "bike",
+    "description": "Sustained moderate effort on the bike. Low-impact alternative to running."
+  },
+  {
+    "id": "rowing_steady",
+    "name": "Rowing Machine (Steady)",
+    "type": "MISS",
+    "duration_minutes": 25,
+    "intensity": "moderate",
+    "calorie_burn_per_min": 11,
+    "equipment": "rower",
+    "description": "Sustained 22-26 strokes per minute. Engages full body. Watch form — drive with the legs."
+  },
+  {
+    "id": "elliptical",
+    "name": "Elliptical",
+    "type": "MISS",
+    "duration_minutes": 30,
+    "intensity": "moderate",
+    "calorie_burn_per_min": 9,
+    "equipment": "elliptical",
+    "description": "Low-impact full-body cardio. Keep resistance high enough that you cannot read mid-set."
+  },
+  {
+    "id": "stair_climber",
+    "name": "Stair Climber",
+    "type": "MISS",
+    "duration_minutes": 20,
+    "intensity": "moderate",
+    "calorie_burn_per_min": 10,
+    "equipment": "stair-climber",
+    "description": "Steady climb at moderate resistance. Hits glutes and calves while raising heart rate."
+  },
+  {
+    "id": "jump_rope",
+    "name": "Jump Rope Intervals",
+    "type": "HIIT",
+    "duration_minutes": 15,
+    "intensity": "high",
+    "calorie_burn_per_min": 14,
+    "equipment": "jump-rope",
+    "description": "30s on / 30s off for 15 minutes. Cheap, portable, brutal on the calves."
+  },
+  {
+    "id": "bike_sprints",
+    "name": "Bike Sprint Intervals",
+    "type": "HIIT",
+    "duration_minutes": 20,
+    "intensity": "high",
+    "calorie_burn_per_min": 13,
+    "equipment": "bike",
+    "description": "30s all-out sprint, 90s easy spin. 8-10 rounds. Massive cardiovascular adaptation in short time."
+  },
+  {
+    "id": "rowing_intervals",
+    "name": "Rowing Intervals",
+    "type": "HIIT",
+    "duration_minutes": 20,
+    "intensity": "high",
+    "calorie_burn_per_min": 14,
+    "equipment": "rower",
+    "description": "500m hard / 1 minute rest, repeat 5-6 times. Low-impact, high payoff."
+  },
+  {
+    "id": "tabata_bw",
+    "name": "Tabata Bodyweight Circuit",
+    "type": "HIIT",
+    "duration_minutes": 16,
+    "intensity": "high",
+    "calorie_burn_per_min": 12,
+    "equipment": "none",
+    "description": "20s work / 10s rest x 8 rounds per exercise. Cycle through burpees, squat jumps, mountain climbers, push-ups."
+  },
+  {
+    "id": "hill_sprints",
+    "name": "Hill Sprints",
+    "type": "HIIT",
+    "duration_minutes": 20,
+    "intensity": "high",
+    "calorie_burn_per_min": 15,
+    "equipment": "none",
+    "description": "Sprint up a moderate hill for 15-20s, walk back down for recovery. 8-12 rounds. Builds power and conditioning."
+  },
+  {
+    "id": "swim_steady",
+    "name": "Swimming (Steady)",
+    "type": "MISS",
+    "duration_minutes": 30,
+    "intensity": "moderate",
+    "calorie_burn_per_min": 10,
+    "equipment": "pool",
+    "description": "Continuous freestyle or breaststroke at sustainable pace. Zero impact, full body."
+  },
+  {
+    "id": "kettlebell_swings",
+    "name": "Kettlebell Swing EMOM",
+    "type": "HIIT",
+    "duration_minutes": 12,
+    "intensity": "high",
+    "calorie_burn_per_min": 13,
+    "equipment": "kettlebell",
+    "description": "10 swings every minute on the minute for 10-12 minutes. Hip-driven posterior chain work."
+  },
+  {
+    "id": "battle_ropes",
+    "name": "Battle Rope Intervals",
+    "type": "HIIT",
+    "duration_minutes": 15,
+    "intensity": "high",
+    "calorie_burn_per_min": 12,
+    "equipment": "battle-rope",
+    "description": "30s work / 30s rest. Alternate waves, slams, and circles. Crushes shoulders and grip."
+  }
+]

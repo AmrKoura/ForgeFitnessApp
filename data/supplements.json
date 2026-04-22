@@ -1,0 +1,122 @@
+[
+  {
+    "id": "whey_protein",
+    "name": "Whey Protein",
+    "purpose": "Convenient high-quality protein source to hit daily protein targets",
+    "recommended_for": ["cut", "bulk", "maintain"],
+    "dose": "20-40 g per serving",
+    "timing": "Post-workout or any time you struggle to hit protein from whole food",
+    "evidence_level": "strong",
+    "notes": "Whey isolate is leanest. Casein is a slow-digesting alternative for before bed."
+  },
+  {
+    "id": "creatine_monohydrate",
+    "name": "Creatine Monohydrate",
+    "purpose": "Improves strength, power output, and muscle volume",
+    "recommended_for": ["cut", "bulk", "maintain"],
+    "dose": "5 g per day",
+    "timing": "Any time of day, consistency matters more than timing",
+    "evidence_level": "strong",
+    "notes": "Most-studied supplement in sports nutrition. No loading phase needed. Expect 1-2 kg of water weight in the first week."
+  },
+  {
+    "id": "vitamin_d3",
+    "name": "Vitamin D3",
+    "purpose": "Supports bone health, immune function, testosterone, and mood",
+    "recommended_for": ["cut", "bulk", "maintain"],
+    "dose": "1000-4000 IU per day (ideally based on a blood test)",
+    "timing": "Take with a meal containing fat for better absorption",
+    "evidence_level": "strong",
+    "notes": "Most people are deficient, especially in winter or if they avoid sun. Pair with K2 for cardiovascular benefits."
+  },
+  {
+    "id": "fish_oil",
+    "name": "Fish Oil (EPA/DHA)",
+    "purpose": "Anti-inflammatory, joint health, cardiovascular support",
+    "recommended_for": ["cut", "bulk", "maintain"],
+    "dose": "1-3 g combined EPA + DHA per day",
+    "timing": "With a meal to reduce fishy burps",
+    "evidence_level": "strong",
+    "notes": "Look for high-quality, third-party tested brands to avoid heavy metals."
+  },
+  {
+    "id": "magnesium_glycinate",
+    "name": "Magnesium Glycinate",
+    "purpose": "Improves sleep quality, muscle relaxation, and stress regulation",
+    "recommended_for": ["cut", "bulk", "maintain"],
+    "dose": "200-400 mg before bed",
+    "timing": "30-60 minutes before sleep",
+    "evidence_level": "moderate",
+    "notes": "Glycinate is gentler on the gut than oxide. Many lifters are low in magnesium due to sweat losses."
+  },
+  {
+    "id": "caffeine",
+    "name": "Caffeine",
+    "purpose": "Improves training intensity, focus, and perceived effort",
+    "recommended_for": ["cut", "bulk", "maintain"],
+    "dose": "100-300 mg pre-workout",
+    "timing": "30-45 minutes before training",
+    "evidence_level": "strong",
+    "notes": "Cycle off occasionally to maintain sensitivity. Avoid after 2 PM if it affects your sleep."
+  },
+  {
+    "id": "beta_alanine",
+    "name": "Beta-Alanine",
+    "purpose": "Buffers muscle acid, improves performance on sets lasting 60-240 seconds",
+    "recommended_for": ["bulk", "maintain"],
+    "dose": "3-5 g daily",
+    "timing": "Any time of day; tingling sensation is harmless",
+    "evidence_level": "moderate",
+    "notes": "Best for hypertrophy rep ranges. Less useful for pure strength or low-rep training."
+  },
+  {
+    "id": "electrolytes",
+    "name": "Electrolyte Powder",
+    "purpose": "Replaces sodium, potassium, and magnesium lost through sweat",
+    "recommended_for": ["cut", "bulk", "maintain"],
+    "dose": "1 serving during or after intense training",
+    "timing": "Mid-workout or post-workout",
+    "evidence_level": "moderate",
+    "notes": "Critical when cutting carbs (low water retention) or training in heat. Watch sugar content in flavored brands."
+  },
+  {
+    "id": "multivitamin",
+    "name": "Multivitamin",
+    "purpose": "Insurance against micronutrient gaps",
+    "recommended_for": ["cut", "maintain"],
+    "dose": "1 serving per day",
+    "timing": "With breakfast",
+    "evidence_level": "moderate",
+    "notes": "Especially useful when cutting calories. Whole foods should still come first."
+  },
+  {
+    "id": "casein",
+    "name": "Casein Protein",
+    "purpose": "Slow-digesting protein for overnight muscle protein synthesis",
+    "recommended_for": ["bulk", "maintain"],
+    "dose": "30-40 g before bed",
+    "timing": "30-60 minutes before sleep",
+    "evidence_level": "moderate",
+    "notes": "Greek yogurt or cottage cheese are whole-food alternatives."
+  },
+  {
+    "id": "ashwagandha",
+    "name": "Ashwagandha (KSM-66)",
+    "purpose": "Reduces cortisol, may improve recovery and sleep",
+    "recommended_for": ["cut", "bulk", "maintain"],
+    "dose": "300-600 mg per day",
+    "timing": "With dinner or before bed",
+    "evidence_level": "emerging",
+    "notes": "Most evidence is for high-stress individuals. Effects are subtle, not stimulating."
+  },
+  {
+    "id": "zinc",
+    "name": "Zinc",
+    "purpose": "Supports immune function, testosterone, and recovery",
+    "recommended_for": ["cut", "bulk", "maintain"],
+    "dose": "15-30 mg per day",
+    "timing": "With food (avoid with calcium)",
+    "evidence_level": "moderate",
+    "notes": "Easy to overdose long-term — don't exceed 40 mg/day. Often included in ZMA blends with magnesium."
+  }
+]
